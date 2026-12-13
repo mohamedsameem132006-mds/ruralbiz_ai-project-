@@ -1,0 +1,55 @@
+[
+  {
+    "id": "bus_station",
+    "label": "Bus Station / Stop",
+    "icon": "bus",
+    "types": [
+      "bus_station",
+      "transit_station"
+    ]
+  },
+  {
+    "id": "train_station",
+    "label": "Railway Station",
+    "icon": "train",
+    "types": [
+      "train_station"
+    ]
+  },
+  {
+    "id": "market",
+    "label": "Public Market / Weekly Mandi / Santhai",
+    "icon": "shopping-bag",
+    "types": [
+      "market",
+      "grocery_or_supermarket"
+    ]
+  },
+  {
+    "id": "school_college",
+    "label": "Schools & Colleges",
+    "icon": "graduation-cap",
+    "types": [
+      "school",
+      "university"
+    ]
+  },
+  {
+    "id": "hospital",
+    "label": "Hospital / Primary Health Center (PHC)",
+    "icon": "activity",
+    "types": [
+      "hospital",
+      "doctor"
+    ]
+  },
+  {
+    "id": "bank",
+    "label": "Bank & ATM Facilities",
+    "icon": "landmark",
+    "types": [
+      "bank",
+      "atm"
+    ]
+  }
+]

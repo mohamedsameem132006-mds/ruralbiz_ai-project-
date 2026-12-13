@@ -1,0 +1,256 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =========================================================================
+   PHASE 1: DESIGN TOKENS (CSS Variables & Theme Mapping)
+   Government Portal Design System — Tamil Nadu Heritage Identity
+   ========================================================================= */
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-soft: var(--secondary-soft);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+
+  --color-app-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-alt: var(--surface-alt);
+  --color-app-border: var(--border);
+  --color-app-text: var(--text);
+  --color-text-muted: var(--text-muted);
+
+  --font-sans: 'Inter', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Poppins', 'Noto Sans Tamil', sans-serif;
+  --font-tamil: 'Noto Sans Tamil', sans-serif;
+}
+
+:root {
+  /* LIGHT THEME (Default) */
+  --primary: #7A1F2B;        /* Temple Maroon */
+  --primary-hover: #5E1520;
+  --primary-soft: #F6E7E9;
+
+  --accent: #D9A21B;         /* Manjal Gold */
+  --accent-hover: #B88512;
+  --accent-soft: #FBF1D6;
+
+  --secondary: #1E2A5E;      /* Indigo (Header / Footer / Sidebar) */
+  --secondary-soft: #E8EAF4;
+
+  --success: #2E7D4F;
+  --warning: #C77700;
+  --danger: #B3261E;
+  --info: #1D5FA8;
+
+  --bg: #FBF7EF;             /* Jasmine Ivory */
+  --surface: #FFFFFF;
+  --surface-alt: #F4EEE2;
+
+  --border: #E3D9C6;
+  --text: #1F1A17;
+  --text-muted: #6B6258;
+
+  /* Geometry & Shadows */
+  --radius-card: 12px;
+  --radius-btn: 8px;
+  --shadow-soft: 0 2px 8px -2px rgba(30, 42, 94, 0.08), 0 1px 4px -1px rgba(30, 42, 94, 0.04);
+  --shadow-elevated: 0 8px 24px -4px rgba(30, 42, 94, 0.12), 0 2px 6px -1px rgba(30, 42, 94, 0.06);
+
+  color-scheme: light;
+}
+
+:root.dark,
+html.dark {
+  /* DARK THEME */
+  --bg: #14101A;
+  --surface: #1E1823;
+  --surface-alt: #271F2D;
+  --border: #3A2F40;
+
+  --text: #F4EEE6;
+  --text-muted: #B3A8B8;
+
+  --primary: #D86A78;
+  --primary-hover: #E88390;
+  --primary-soft: #381A22;
+
+  --accent: #E8B84A;
+  --accent-hover: #F0C968;
+  --accent-soft: #382D15;
+
+  --secondary: #2A3470;
+  --secondary-soft: #1D234A;
+
+  --success: #48A76E;
+  --warning: #E08A0A;
+  --danger: #D3453D;
+  --info: #4588D4;
+
+  --shadow-soft: 0 2px 8px -2px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 8px 24px -4px rgba(0, 0, 0, 0.6);
+
+  color-scheme: dark;
+}
+
+/* Base Body Styles */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 14px;
+  line-height: 1.5;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Heading Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--text);
+}
+
+/* Tabular numbers for currency, tables, stats */
+.tabular-nums, table, .metric-value, [data-tabular="true"] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Selection Highlight */
+::selection {
+  background-color: var(--accent-soft);
+  color: var(--text);
+}
+
+/* Traditional Karai Border Pattern (Maroon & Gold strip) */
+.tn-karai-border {
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(
+    90deg,
+    var(--primary) 0%,
+    var(--primary) 35%,
+    var(--accent) 35%,
+    var(--accent) 50%,
+    var(--primary) 50%,
+    var(--primary) 85%,
+    var(--accent) 85%,
+    var(--accent) 100%
+  );
+  background-size: 40px 4px;
+}
+
+/* Subtle Kolam / Gopuram Watermark Background */
+.bg-gopuram-pattern {
+  background-image: radial-gradient(var(--border) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Accessible Focus States */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Modern Accessible Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Prefers Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* =========================================================================
+   A4 PRINT STYLES FOR RURALBIZ REPORT DOSSIER
+   ========================================================================= */
+
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+  /* Force exact background colors and graphics */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  /* Hide entire application shell and on-screen UI */
+  body * {
+    visibility: hidden;
+  }
+
+  /* Make report document and its children visible */
+  #ruralbiz-report-document,
+  #ruralbiz-report-document * {
+    visibility: visible;
+  }
+
+  /* Position report document at the very top-left of page */
+  #ruralbiz-report-document {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+    box-shadow: none !important;
+  }
+
+  /* Prevent sections, tables, metric boxes from splitting */
+  .report-document-sheet section,
+  .report-document-sheet div,
+  .report-document-sheet table,
+  .report-document-sheet tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  /* Remove browser headers and footers margins */
+  html, body {
+    background: #FFFFFF !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}

@@ -1,0 +1,757 @@
+[
+  {
+    "id": "ariyalur",
+    "name": "Ariyalur",
+    "zone": "Central",
+    "headquarters": "Ariyalur",
+    "taluks": [
+      "Ariyalur",
+      "Sendurai",
+      "Udayarpalayam",
+      "Andimadam"
+    ],
+    "coordinates": {
+      "lat": 11.1401,
+      "lng": 79.0786
+    }
+  },
+  {
+    "id": "chengalpattu",
+    "name": "Chengalpattu",
+    "zone": "Northern",
+    "headquarters": "Chengalpattu",
+    "taluks": [
+      "Chengalpattu",
+      "Cheyyur",
+      "Maduranthakam",
+      "Pallavaram",
+      "Tambaram",
+      "Tirukalukundram",
+      "Vandalur"
+    ],
+    "coordinates": {
+      "lat": 12.6841,
+      "lng": 79.9836
+    }
+  },
+  {
+    "id": "chennai",
+    "name": "Chennai",
+    "zone": "Northern",
+    "headquarters": "Chennai",
+    "taluks": [
+      "Alandur",
+      "Ambattur",
+      "Aminjikarai",
+      "Ayanavaram",
+      "Egmore",
+      "Guindy",
+      "Madhavaram",
+      "Mylapore",
+      "Perambur",
+      "Purasawalkam",
+      "Sholinganallur",
+      "Tondiarpet",
+      "Velachery"
+    ],
+    "coordinates": {
+      "lat": 13.0827,
+      "lng": 80.2707
+    }
+  },
+  {
+    "id": "coimbatore",
+    "name": "Coimbatore",
+    "zone": "Western",
+    "headquarters": "Coimbatore",
+    "taluks": [
+      "Coimbatore North",
+      "Coimbatore South",
+      "Kinathukadavu",
+      "Mettupalayam",
+      "Pollachi",
+      "Sulur",
+      "Valparai",
+      "Annur",
+      "Madukkarai",
+      "Perur"
+    ],
+    "coordinates": {
+      "lat": 11.0168,
+      "lng": 76.9558
+    }
+  },
+  {
+    "id": "cuddalore",
+    "name": "Cuddalore",
+    "zone": "Northern",
+    "headquarters": "Cuddalore",
+    "taluks": [
+      "Cuddalore",
+      "Bhuvanagiri",
+      "Chidambaram",
+      "Kattumannarkoil",
+      "Kurinjipadi",
+      "Panruti",
+      "Srimushnam",
+      "Tittakudi",
+      "Veppur",
+      "Virudhachalam"
+    ],
+    "coordinates": {
+      "lat": 11.748,
+      "lng": 79.7714
+    }
+  },
+  {
+    "id": "dharmapuri",
+    "name": "Dharmapuri",
+    "zone": "Western",
+    "headquarters": "Dharmapuri",
+    "taluks": [
+      "Dharmapuri",
+      "Harur",
+      "Karimangalam",
+      "Nallampalli",
+      "Palacode",
+      "Pappireddipatti",
+      "Pennagaram"
+    ],
+    "coordinates": {
+      "lat": 12.1211,
+      "lng": 78.1582
+    }
+  },
+  {
+    "id": "dindigul",
+    "name": "Dindigul",
+    "zone": "Southern",
+    "headquarters": "Dindigul",
+    "taluks": [
+      "Dindigul East",
+      "Dindigul West",
+      "Athoor",
+      "Gujiliamparai",
+      "Kodaikanal",
+      "Natham",
+      "Nilakottai",
+      "Oddanchatram",
+      "Palani",
+      "Vedasandur"
+    ],
+    "coordinates": {
+      "lat": 10.3673,
+      "lng": 77.9803
+    }
+  },
+  {
+    "id": "erode",
+    "name": "Erode",
+    "zone": "Western",
+    "headquarters": "Erode",
+    "taluks": [
+      "Erode",
+      "Bhavani",
+      "Gobichettipalayam",
+      "Anthiyur",
+      "Modakurichi",
+      "Perundurai",
+      "Sathyamangalam",
+      "Thalavadi",
+      "Kodumudi"
+    ],
+    "coordinates": {
+      "lat": 11.341,
+      "lng": 77.7172
+    }
+  },
+  {
+    "id": "kallakurichi",
+    "name": "Kallakurichi",
+    "zone": "Northern",
+    "headquarters": "Kallakurichi",
+    "taluks": [
+      "Kallakurichi",
+      "Chinnasalem",
+      "Kalvarayan Hills",
+      "Sankarapuram",
+      "Tirukkovilur",
+      "Ulundurpet"
+    ],
+    "coordinates": {
+      "lat": 11.7384,
+      "lng": 78.9639
+    }
+  },
+  {
+    "id": "kancheepuram",
+    "name": "Kancheepuram",
+    "zone": "Northern",
+    "headquarters": "Kancheepuram",
+    "taluks": [
+      "Kancheepuram",
+      "Kundrathur",
+      "Sriperumbudur",
+      "Uthiramerur",
+      "Walajabad"
+    ],
+    "coordinates": {
+      "lat": 12.8342,
+      "lng": 79.7036
+    }
+  },
+  {
+    "id": "kanniyakumari",
+    "name": "Kanniyakumari",
+    "zone": "Southern",
+    "headquarters": "Nagercoil",
+    "taluks": [
+      "Agastheeswaram",
+      "Kalkulam",
+      "Killiyoor",
+      "Thiruvattar",
+      "Thovalai",
+      "Vilavancode"
+    ],
+    "coordinates": {
+      "lat": 8.0883,
+      "lng": 77.5385
+    }
+  },
+  {
+    "id": "karur",
+    "name": "Karur",
+    "zone": "Central",
+    "headquarters": "Karur",
+    "taluks": [
+      "Karur",
+      "Aravakurichi",
+      "Kadavur",
+      "Krishnarayapuram",
+      "Kulithalai",
+      "Manmangalam",
+      "Pugalur"
+    ],
+    "coordinates": {
+      "lat": 10.9601,
+      "lng": 78.0766
+    }
+  },
+  {
+    "id": "krishnagiri",
+    "name": "Krishnagiri",
+    "zone": "Western",
+    "headquarters": "Krishnagiri",
+    "taluks": [
+      "Krishnagiri",
+      "Bargur",
+      "Hosur",
+      "Pochampalli",
+      "Uthangarai",
+      "Denkanikottai",
+      "Shoolagiri",
+      "Anchetti"
+    ],
+    "coordinates": {
+      "lat": 12.5186,
+      "lng": 78.2137
+    }
+  },
+  {
+    "id": "madurai",
+    "name": "Madurai",
+    "zone": "Southern",
+    "headquarters": "Madurai",
+    "taluks": [
+      "Madurai North",
+      "Madurai South",
+      "Madurai East",
+      "Madurai West",
+      "Melur",
+      "Peraiyur",
+      "Thirumangalam",
+      "Thiruparankundram",
+      "Usilampatti",
+      "Vadipatti"
+    ],
+    "coordinates": {
+      "lat": 9.9252,
+      "lng": 78.1198
+    }
+  },
+  {
+    "id": "mayiladuthurai",
+    "name": "Mayiladuthurai",
+    "zone": "Central",
+    "headquarters": "Mayiladuthurai",
+    "taluks": [
+      "Mayiladuthurai",
+      "Kuthalam",
+      "Sirkazhi",
+      "Tharangambadi"
+    ],
+    "coordinates": {
+      "lat": 11.1035,
+      "lng": 79.655
+    }
+  },
+  {
+    "id": "nagapattinam",
+    "name": "Nagapattinam",
+    "zone": "Central",
+    "headquarters": "Nagapattinam",
+    "taluks": [
+      "Nagapattinam",
+      "Kilvelur",
+      "Thirukkuvalai",
+      "Vedaranyam"
+    ],
+    "coordinates": {
+      "lat": 10.7672,
+      "lng": 79.8424
+    }
+  },
+  {
+    "id": "namakkal",
+    "name": "Namakkal",
+    "zone": "Western",
+    "headquarters": "Namakkal",
+    "taluks": [
+      "Namakkal",
+      "Kabilarmalai",
+      "Kolli Hills",
+      "Kumarapalayam",
+      "Mohanur",
+      "Paramathi Velur",
+      "Rasipuram",
+      "Sendamangalam",
+      "Tiruchengode"
+    ],
+    "coordinates": {
+      "lat": 11.2189,
+      "lng": 78.1674
+    }
+  },
+  {
+    "id": "nilgiris",
+    "name": "Nilgiris",
+    "zone": "Western",
+    "headquarters": "Udhagamandalam (Ooty)",
+    "taluks": [
+      "Udhagamandalam",
+      "Coonoor",
+      "Gudalur",
+      "Kotagiri",
+      "Kundah",
+      "Pandalur"
+    ],
+    "coordinates": {
+      "lat": 11.4102,
+      "lng": 76.695
+    }
+  },
+  {
+    "id": "perambalur",
+    "name": "Perambalur",
+    "zone": "Central",
+    "headquarters": "Perambalur",
+    "taluks": [
+      "Perambalur",
+      "Alathur",
+      "Kunnam",
+      "Veppanthattai"
+    ],
+    "coordinates": {
+      "lat": 11.2342,
+      "lng": 78.8821
+    }
+  },
+  {
+    "id": "pudukkottai",
+    "name": "Pudukkottai",
+    "zone": "Central",
+    "headquarters": "Pudukkottai",
+    "taluks": [
+      "Pudukkottai",
+      "Alangudi",
+      "Aranthangi",
+      "Avudaiyarkoil",
+      "Gandarvakottai",
+      "Iluppur",
+      "Karambakkudi",
+      "Kulathur",
+      "Manamelkudi",
+      "Ponnamaravathi",
+      "Thirumayam",
+      "Viralimalai"
+    ],
+    "coordinates": {
+      "lat": 10.3797,
+      "lng": 78.8208
+    }
+  },
+  {
+    "id": "ramanathapuram",
+    "name": "Ramanathapuram",
+    "zone": "Southern",
+    "headquarters": "Ramanathapuram",
+    "taluks": [
+      "Ramanathapuram",
+      "Kadaladi",
+      "Kamuthi",
+      "Keelakarai",
+      "Mudukulathur",
+      "Paramakudi",
+      "Rameswaram",
+      "Tiruvadanai"
+    ],
+    "coordinates": {
+      "lat": 9.3639,
+      "lng": 78.8395
+    }
+  },
+  {
+    "id": "ranipet",
+    "name": "Ranipet",
+    "zone": "Northern",
+    "headquarters": "Ranipet",
+    "taluks": [
+      "Ranipet",
+      "Arakkonam",
+      "Arcot",
+      "Kalavai",
+      "Nemili",
+      "Sholinghur",
+      "Walajah"
+    ],
+    "coordinates": {
+      "lat": 12.9299,
+      "lng": 79.3327
+    }
+  },
+  {
+    "id": "salem",
+    "name": "Salem",
+    "zone": "Western",
+    "headquarters": "Salem",
+    "taluks": [
+      "Salem",
+      "Salem South",
+      "Salem West",
+      "Attur",
+      "Edappadi",
+      "Gangavalli",
+      "Mettur",
+      "Omalur",
+      "Pethanaickenpalayam",
+      "Sankari",
+      "Valapady",
+      "Yercaud"
+    ],
+    "coordinates": {
+      "lat": 11.6643,
+      "lng": 78.146
+    }
+  },
+  {
+    "id": "sivaganga",
+    "name": "Sivaganga",
+    "zone": "Southern",
+    "headquarters": "Sivaganga",
+    "taluks": [
+      "Sivaganga",
+      "Devakottai",
+      "Ilaiyangudi",
+      "Kalaiyarkovil",
+      "Karaikudi",
+      "Manamadurai",
+      "Singampunari",
+      "Tiruppuvanam"
+    ],
+    "coordinates": {
+      "lat": 9.8433,
+      "lng": 78.4809
+    }
+  },
+  {
+    "id": "tenkasi",
+    "name": "Tenkasi",
+    "zone": "Southern",
+    "headquarters": "Tenkasi",
+    "taluks": [
+      "Tenkasi",
+      "Alangulam",
+      "Kadayanallur",
+      "Sankarankovil",
+      "Shenkottai",
+      "Sivagiri",
+      "Thiruvengadam",
+      "Veerakeralamputhur"
+    ],
+    "coordinates": {
+      "lat": 8.9594,
+      "lng": 77.3161
+    }
+  },
+  {
+    "id": "thanjavur",
+    "name": "Thanjavur",
+    "zone": "Central",
+    "headquarters": "Thanjavur",
+    "taluks": [
+      "Thanjavur",
+      "Budalur",
+      "Kumbakonam",
+      "Orathanadu",
+      "Papanasam",
+      "Pattukkottai",
+      "Peravurani",
+      "Thiruvaiyaru",
+      "Thiruvidaimarudur"
+    ],
+    "coordinates": {
+      "lat": 10.787,
+      "lng": 79.1378
+    }
+  },
+  {
+    "id": "theni",
+    "name": "Theni",
+    "zone": "Southern",
+    "headquarters": "Theni",
+    "taluks": [
+      "Theni",
+      "Andipatti",
+      "Bodinayakanur",
+      "Periyakulam",
+      "Uthamapalayam"
+    ],
+    "coordinates": {
+      "lat": 10.0104,
+      "lng": 77.4768
+    }
+  },
+  {
+    "id": "thoothukudi",
+    "name": "Thoothukudi",
+    "zone": "Southern",
+    "headquarters": "Thoothukudi",
+    "taluks": [
+      "Thoothukudi",
+      "Eral",
+      "Ettayapuram",
+      "Kayathar",
+      "Kovilpatti",
+      "Ottapidaram",
+      "Sathankulam",
+      "Srivaikuntam",
+      "Tiruchendur",
+      "Vilathikulam"
+    ],
+    "coordinates": {
+      "lat": 8.7642,
+      "lng": 78.1348
+    }
+  },
+  {
+    "id": "tiruchirappalli",
+    "name": "Tiruchirappalli",
+    "zone": "Central",
+    "headquarters": "Tiruchirappalli",
+    "taluks": [
+      "Tiruchirappalli East",
+      "Tiruchirappalli West",
+      "Lalgudi",
+      "Manachanallur",
+      "Manapparai",
+      "Marungapuri",
+      "Musiri",
+      "Srirangam",
+      "Thottiyam",
+      "Thuraiyur"
+    ],
+    "coordinates": {
+      "lat": 10.7905,
+      "lng": 78.7047
+    }
+  },
+  {
+    "id": "tirunelveli",
+    "name": "Tirunelveli",
+    "zone": "Southern",
+    "headquarters": "Tirunelveli",
+    "taluks": [
+      "Tirunelveli",
+      "Ambasamudram",
+      "Cheranmahadevi",
+      "Manur",
+      "Nanguneri",
+      "Palayamkottai",
+      "Radhapuram",
+      "Tisayanvilai"
+    ],
+    "coordinates": {
+      "lat": 8.7139,
+      "lng": 77.7567
+    }
+  },
+  {
+    "id": "tirupathur",
+    "name": "Tirupathur",
+    "zone": "Northern",
+    "headquarters": "Tirupathur",
+    "taluks": [
+      "Tirupathur",
+      "Ambur",
+      "Natrampalli",
+      "Vaniyambadi"
+    ],
+    "coordinates": {
+      "lat": 12.4958,
+      "lng": 78.5678
+    }
+  },
+  {
+    "id": "tiruppur",
+    "name": "Tiruppur",
+    "zone": "Western",
+    "headquarters": "Tiruppur",
+    "taluks": [
+      "Tiruppur North",
+      "Tiruppur South",
+      "Avinashi",
+      "Dharapuram",
+      "Kangeyam",
+      "Madathukulam",
+      "Uthukuli",
+      "Udumalaipettai"
+    ],
+    "coordinates": {
+      "lat": 11.1085,
+      "lng": 77.3411
+    }
+  },
+  {
+    "id": "tiruvallur",
+    "name": "Tiruvallur",
+    "zone": "Northern",
+    "headquarters": "Tiruvallur",
+    "taluks": [
+      "Tiruvallur",
+      "Avadi",
+      "Gummidipoondi",
+      "Pallipattu",
+      "Ponneri",
+      "Poonamallee",
+      "R.K. Pet",
+      "Tiruttani",
+      "Uthukkottai"
+    ],
+    "coordinates": {
+      "lat": 13.1432,
+      "lng": 79.9079
+    }
+  },
+  {
+    "id": "tiruvannamalai",
+    "name": "Tiruvannamalai",
+    "zone": "Northern",
+    "headquarters": "Tiruvannamalai",
+    "taluks": [
+      "Tiruvannamalai",
+      "Arni",
+      "Chengam",
+      "Chetpet",
+      "Cheyyar",
+      "Jamunamarathur",
+      "Kalasapakkam",
+      "Kilpennathur",
+      "Polur",
+      "Thandrampet",
+      "Vandavasi"
+    ],
+    "coordinates": {
+      "lat": 12.2253,
+      "lng": 79.0747
+    }
+  },
+  {
+    "id": "tiruvarur",
+    "name": "Tiruvarur",
+    "zone": "Central",
+    "headquarters": "Tiruvarur",
+    "taluks": [
+      "Tiruvarur",
+      "Kodavasal",
+      "Koothanallur",
+      "Mannargudi",
+      "Nannilam",
+      "Needamangalam",
+      "Thiruthuraipoondi",
+      "Valangaiman"
+    ],
+    "coordinates": {
+      "lat": 10.7725,
+      "lng": 79.6365
+    }
+  },
+  {
+    "id": "vellore",
+    "name": "Vellore",
+    "zone": "Northern",
+    "headquarters": "Vellore",
+    "taluks": [
+      "Vellore",
+      "Anaicut",
+      "Gudiyatham",
+      "Katpadi",
+      "K.V. Kuppam",
+      "Pernambut"
+    ],
+    "coordinates": {
+      "lat": 12.9165,
+      "lng": 79.1325
+    }
+  },
+  {
+    "id": "viluppuram",
+    "name": "Viluppuram",
+    "zone": "Northern",
+    "headquarters": "Viluppuram",
+    "taluks": [
+      "Viluppuram",
+      "Gingee",
+      "Kandachipuram",
+      "Marakkanam",
+      "Melmalayanur",
+      "Tindivanam",
+      "Vanur",
+      "Vikravandi"
+    ],
+    "coordinates": {
+      "lat": 11.9401,
+      "lng": 79.4861
+    }
+  },
+  {
+    "id": "virudhunagar",
+    "name": "Virudhunagar",
+    "zone": "Southern",
+    "headquarters": "Virudhunagar",
+    "taluks": [
+      "Virudhunagar",
+      "Aruppukkottai",
+      "Kariyapatti",
+      "Rajapalayam",
+      "Sathur",
+      "Sivakasi",
+      "Srivilliputhur",
+      "Tiruchuli",
+      "Vembakottai"
+    ],
+    "coordinates": {
+      "lat": 9.5872,
+      "lng": 77.9514
+    }
+  }
+]
